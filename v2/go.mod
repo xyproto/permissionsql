@@ -19,7 +19,7 @@ require (
 	github.com/pingcap/log v1.1.1-0.20260227082333-572e590d08f1 // indirect
 	github.com/pingcap/tidb/pkg/parser v0.0.0-20261204192017-86e528b330bf // indirect
 	github.com/xyproto/env/v2 v2.6.0 // indirect
-	github.com/xyproto/randomstring v1.2.0 // indirect
+	github.com/xyproto/randomstring v1.2.1 // indirect
 	go.uber.org/atomic v1.12.0 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
 	go.uber.org/zap v1.28.0 // indirect
