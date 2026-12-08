@@ -5,7 +5,7 @@ go 1.27.3
 require (
 	github.com/xyproto/cookie/v2 v2.2.7
 	github.com/xyproto/pinterface/v2 v2.1.2
-	github.com/xyproto/simplemaria v1.4.0
+	github.com/xyproto/simplemaria v1.4.1
 	golang.org/x/crypto v0.60.0
 )
 
@@ -17,7 +17,7 @@ require (
 	github.com/klauspost/compress v1.20.5 // indirect
 	github.com/pingcap/errors v0.11.5-0.20260310054046-9c8b3586e4b2 // indirect
 	github.com/pingcap/log v1.1.1-0.20260227082333-572e590d08f1 // indirect
-	github.com/pingcap/tidb/pkg/parser v0.0.0-20261204192017-86e528b330bf // indirect
+	github.com/pingcap/tidb/pkg/parser v0.0.0-20261208143235-32438d055a8e // indirect
 	github.com/xyproto/env/v2 v2.6.0 // indirect
 	github.com/xyproto/randomstring v1.2.1 // indirect
 	go.uber.org/atomic v1.12.0 // indirect

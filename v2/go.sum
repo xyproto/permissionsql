@@ -18,8 +18,8 @@ github.com/pingcap/errors v0.11.5-0.20260310054046-9c8b3586e4b2 h1:cLgCk5mwDG9lD
 github.com/pingcap/errors v0.11.5-0.20260310054046-9c8b3586e4b2/go.mod h1:ktAJCA9lxrHHjVyVl2pKJFvzBnq2eZbb+CUOjBRPlXo=
 github.com/pingcap/log v1.1.1-0.20260227082333-572e590d08f1 h1:A2bEfgSb7hLwR9mxDszgGKweF+xY9YoTDG+8RjdFjDE=
 github.com/pingcap/log v1.1.1-0.20260227082333-572e590d08f1/go.mod h1:pxfz2oJfAuhwrb3/rcLqD//GS/5gRP4gD022iP3cEO0=
-github.com/pingcap/tidb/pkg/parser v0.0.0-20261204192017-86e528b330bf h1:TobLlNTWdMSdCVPiuRKQGBDBxfpjIr1H7c5wP1p+9xE=
-github.com/pingcap/tidb/pkg/parser v0.0.0-20261204192017-86e528b330bf/go.mod h1:XEb47aWhoyxiATE2QINEetOfdbwsauNVGBKReBloGAU=
+github.com/pingcap/tidb/pkg/parser v0.0.0-20261208143235-32438d055a8e h1:LkeHlUCps4Az5C/BnZ9rGZCFiebIc/9Ogcb9l0yqFGs=
+github.com/pingcap/tidb/pkg/parser v0.0.0-20261208143235-32438d055a8e/go.mod h1:XEb47aWhoyxiATE2QINEetOfdbwsauNVGBKReBloGAU=
 github.com/pmezard/go-difflib v1.0.0/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=
 github.com/shopspring/decimal v1.4.0 h1:bxl37RwXBklmTi0C79JfXCEBD1cqqHt0bbgBAGFp81k=
 github.com/shopspring/decimal v1.4.0/go.mod h1:gawqmDU56v4yIKSwfBSFip1HdCCXN8/+DMd9qYNcwME=
@@ -42,8 +42,8 @@ github.com/xyproto/pinterface/v2 v2.1.2 h1:PhCqZpwknL0w0o1FNv9XsCk54ArgK7fogwvvB
 github.com/xyproto/pinterface/v2 v2.1.2/go.mod h1:JEnbIgxF7qfkASFr8EXLhd2ymhd6xLG0Eq5xkFHqyXw=
 github.com/xyproto/randomstring v1.2.1 h1:58CdpM//+BammBLFV3tsKt6ObvKjM636koSw81gjGVE=
 github.com/xyproto/randomstring v1.2.1/go.mod h1:rgmS5DeNXLivK7YprL0pY+lTuhNQW3iGxZ18UQApw/E=
-github.com/xyproto/simplemaria v1.4.0 h1:ji4Ot26cBsabEbFWSPyeQ1D4SuQNnBiGlK3sqG9f+Z8=
-github.com/xyproto/simplemaria v1.4.0/go.mod h1:XP7XH2k3a6A4SqX2hDEW4xpqWSKxHwQ1GrlQdUDbSq0=
+github.com/xyproto/simplemaria v1.4.1 h1:NHX3w8jsCEVL5EphFXTRtcWwOkNw04cisGYjvUNGk1Q=
+github.com/xyproto/simplemaria v1.4.1/go.mod h1:WNhTu/AdshiB5UObhBzXSXAiB2gXvgnys4q+6wqS16o=
 go.uber.org/atomic v1.11.0/go.mod h1:LUxbIzbOniOlMKjJjyPfpl4v+PKK2cNJn91OQbhoJI0=
 go.uber.org/atomic v1.12.0 h1:BvcXdFKuviU4fTL/f+SxdQ5qJX/Jix8pAkgdUcb3XOE=
 go.uber.org/atomic v1.12.0/go.mod h1:I6c4cg+6HCxRjfjSsYtApoFILnpc0CGUdGkXVqbYVNk=
